@@ -1,9 +1,9 @@
-### Rocksplicator Controller - Automation of Cluster Management for Rocksplicator
+# Rocksplicator Controller - Automation of Cluster Management for Rocksplicator
 
 ## Feature Roadmap
 
-# Old completed task clean up
+### Old completed task clean up
 
-# Cluster Manager 
+### Cluster Manager 
 
-# Host Replacement 
+### Host Replacement 
